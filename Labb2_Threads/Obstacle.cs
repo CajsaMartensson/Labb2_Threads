@@ -33,8 +33,7 @@ namespace Labb2_Threads
 
             }
             else if (18 >= randomNumber) //10 av 50
-            {
-                //Fixa så det blir rätt med hastighet
+            { 
                 Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine($"\n{car.Name} har motorfel, hastigheten sänks till {car.Speed - 1} km/h...");
                 Console.ForegroundColor = ConsoleColor.White;
